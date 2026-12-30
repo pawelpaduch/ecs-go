@@ -1,7 +1,7 @@
 package commands
 
 import (
-	"github.com/piotrjaromin/ecs-go/pkg/services"
+	"github.com/pawelpaduch/ecs-go/pkg/services"
 	"github.com/urfave/cli"
 )
 

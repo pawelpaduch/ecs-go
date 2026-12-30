@@ -21,7 +21,7 @@ jobs:
         uses: "docker/setup-buildx-action@v1"
       - name: "docker push"
         env:
-          REPOSITORY: "piotrjaromin/ecs-go"
+          REPOSITORY: "pawelpaduch/ecs-go"
           IMAGE_TAG: "${{ github.sha }}"
         run: |
           docker build -t $REPOSITORY:${{ env.COMMIT_SHA }} .

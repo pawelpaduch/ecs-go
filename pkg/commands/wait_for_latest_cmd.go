@@ -2,7 +2,7 @@ package commands
 
 import (
 	"fmt"
-	"github.com/piotrjaromin/ecs-go/pkg/services"
+	"github.com/pawelpaduch/ecs-go/pkg/services"
 	"github.com/urfave/cli"
 	"strings"
 )

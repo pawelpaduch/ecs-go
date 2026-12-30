@@ -7,10 +7,10 @@ import (
 	awssdk "github.com/aws/aws-sdk-go/aws"
 	ecssdk "github.com/aws/aws-sdk-go/service/ecs"
 
-	"github.com/piotrjaromin/ecs-go/pkg/aws"
-	"github.com/piotrjaromin/ecs-go/pkg/aws/codedeploy"
-	"github.com/piotrjaromin/ecs-go/pkg/aws/ecr"
-	"github.com/piotrjaromin/ecs-go/pkg/aws/ecs"
+	"github.com/pawelpaduch/ecs-go/pkg/aws"
+	"github.com/pawelpaduch/ecs-go/pkg/aws/codedeploy"
+	"github.com/pawelpaduch/ecs-go/pkg/aws/ecr"
+	"github.com/pawelpaduch/ecs-go/pkg/aws/ecs"
 
 	"fmt"
 	"strconv"

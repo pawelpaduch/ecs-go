@@ -1,4 +1,4 @@
-module github.com/piotrjaromin/ecs-go
+module github.com/pawelpaduch/ecs-go
 
 go 1.16
 

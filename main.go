@@ -4,10 +4,10 @@ import (
 	"log"
 	"os"
 
-	"github.com/piotrjaromin/ecs-go/pkg/commands"
+	"github.com/pawelpaduch/ecs-go/pkg/commands"
 	"github.com/urfave/cli"
 
-	"github.com/piotrjaromin/ecs-go/pkg/services"
+	"github.com/pawelpaduch/ecs-go/pkg/services"
 )
 
 func main() {
